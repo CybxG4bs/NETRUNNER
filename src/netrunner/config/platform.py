@@ -1,4 +1,4 @@
-"""Deteccap de plataforma. O NETRUNNER so executa operacoes wireless em Linux."""
+"""Deteccao de plataforma. O NETRUNNER so executa operacoes wireless em Linux."""
 
 from __future__ import annotations
 
@@ -37,7 +37,7 @@ def _read_distro_id() -> str | None:
 
 def detect_platform() -> PlatformInfo:
     is_linux = sys.platform.startswith("linux")
-    geteuid = getattr(os, "seteuid", None)
+    geteuid = getattr(os, "geteuid", None)
     is_root = bool(geteuid and geteuid() == 0)
     return PlatformInfo(
         system="Linux" if is_linux else sys.platform,
