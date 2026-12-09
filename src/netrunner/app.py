@@ -13,6 +13,7 @@ from netrunner.execution.allowlist import DEFAULT_ALLOWLIST
 from netrunner.execution.gateway import ExecutionGateway
 from netrunner.storage.database import Database
 
+
 def run_check(info: PlatformInfo, gateway: ExecutionGateway) -> int:
     """Verificacao somente-leitura do ambiente (sem GUI). Util via SSH/terminal."""
     print(f"NETRUNNER {__version__}")

@@ -11,7 +11,7 @@ class ValidationError(ValueError):
 
 # IFNAMSIZ do Linux = 16 (15 caracteres + NUL). fullmatch evita o '\n' final do '$'
 
-_IFACE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-0_.:-]{0,14}")
+_IFACE_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.:-]{0,14}")
 _MAC_RE = re.compile(r"(?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}")
 
 def _require_str(value: object, field: str) -> str:

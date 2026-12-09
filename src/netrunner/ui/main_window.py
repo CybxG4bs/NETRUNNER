@@ -8,6 +8,7 @@ from PySide6.QtWidgets import QLabel, QMainWindow, QVBoxLayout, QWidget
 from netrunner import __version__
 from netrunner.config.platform import PlatformInfo
 
+
 class MainWindow(QMainWindow):
     def __init__(self, info: PlatformInfo) -> None:
         super().__init__()

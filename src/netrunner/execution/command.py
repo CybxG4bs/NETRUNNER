@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass
 from enum import IntEnum
 
-_TOOL_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.+-]")
+_TOOL_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.+-]*")
 
 class RiskLevel(IntEnum):
     READ_ONLY = 0 # inventario/diagnostico, nao altera nada
